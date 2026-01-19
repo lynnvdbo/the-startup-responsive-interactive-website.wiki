@@ -13,6 +13,11 @@ Oplossing een alt attribute toevoegen. Ik weet alleen niet hoe, want volgens mij
 
 <img width="572" height="460" alt="Scherm­afbeelding 2026-01-19 om 23 29 45" src="https://github.com/user-attachments/assets/fdfdc659-0d29-483a-ac83-1ecb9949e9f3" />
 
+**Niet genoeg contrast**
+
+Het gegeven design heeft deze kleuren, maar ik kan in hun styleguide kijken en testen welke kleuren wel ene geod contrast hebben.
+
+<img width="759" height="486" alt="Scherm­afbeelding 2026-01-19 om 23 32 28" src="https://github.com/user-attachments/assets/4d1c9331-f6c9-469a-887c-25e4c2d05cdb" />
 
 
 # Handmatige test
