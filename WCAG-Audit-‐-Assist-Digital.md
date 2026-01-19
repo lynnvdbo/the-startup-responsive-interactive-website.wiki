@@ -34,19 +34,41 @@ Wanneer ik de Voice-Over aan heb staan dan gaat hij van boven naar beneden alle 
 
 ## 3. Interactive elements
 
-Er is onderscheidt bij de buttons bij niet-interactieve en interactive. Als je met je muis erover hovert wordt kleur wordt lichter waardoor de gebruiker ziet dat het een button is er dat er een mogelijkheid is om er op te klikken.
+Er is verschil bij de buttons bij niet-interactieve en interactive. Als je met je muis erover hovert krijgt de knop een omlijning met de kleur die de button daarvoor was en de binnenkant is transparant. De gebruiker kan zo goed zien dat je er op kan klikken.
 
-<img width="400" height="255" alt="Image" src="https://github.com/user-attachments/assets/9063b526-3f8c-4dbb-8fce-b39c693b3b3d" />
 
-Met de volgende linkjes heb ik als je met je muis eroverheen hovert een streepje onder de tekst toegevoegd + de tekstkleur veranderd, zodat ze weten dat er het een interactive linkje is.
+<img width="458" height="99" alt="Scherm­afbeelding 2026-01-19 om 23 45 38" src="https://github.com/user-attachments/assets/53d20e36-e8be-4435-b000-007a82e9d944" />
 
-<img width="300" height="74" alt="Image" src="https://github.com/user-attachments/assets/824b0cf4-66ef-49d9-aa57-c915007d9f65" />
-<img width="266" height="71" alt="Image" src="https://github.com/user-attachments/assets/3006147b-b81b-43cc-bb2a-b4fc0135d66e" />
+<img width="478" height="99" alt="Scherm­afbeelding 2026-01-19 om 23 45 43" src="https://github.com/user-attachments/assets/60f5f2a7-686f-4588-a598-10aa9f58222e" />
 
-En bij de locatie heb ik de tekst bold gemaakt, zodat het de gebruiker aandacht trekt en wanneer je er met je muis overheen gaat dan verkleurd de tekst en wordt et onderstreept
+Hetzelfde geld bij de button in het hamburger menu en de knoppen onder aan de pagina.
 
-<img width="382" height="73" alt="Scherm­afbeelding 2025-10-30 om 00 51 20" src="https://github.com/user-attachments/assets/2cef3ef6-be90-4586-977b-03e3ced3c810" />
-<img width="389" height="74" alt="Scherm­afbeelding 2025-10-30 om 00 48 56" src="https://github.com/user-attachments/assets/a1d3cbad-4055-48aa-9b63-a27503bd7dd1" />
+Contact button in hamburgermenu
+
+<img width="250" height="500" alt="Scherm­afbeelding 2026-01-19 om 23 51 24" src="https://github.com/user-attachments/assets/5a50bbf4-0e74-4568-aa84-8edb8c41a855" />
+
+<img width="250" height="500" alt="Scherm­afbeelding 2026-01-19 om 23 51 30" src="https://github.com/user-attachments/assets/127672c1-2a90-408a-94ec-52db66f99979" />
+
+andere twee knoppen 
+
+normaal
+
+<img width="396" height="100" alt="Scherm­afbeelding 2026-01-19 om 23 46 01" src="https://github.com/user-attachments/assets/3fec93b1-ef77-4fe4-b6f7-ba214cf20ad9" />
+
+hover states
+
+<img width="453" height="100" alt="Scherm­afbeelding 2026-01-19 om 23 46 12" src="https://github.com/user-attachments/assets/0f9bc2e3-d841-42be-b7c5-32820e621a08" />
+
+<img width="405" height="100" alt="Scherm­afbeelding 2026-01-19 om 23 46 06" src="https://github.com/user-attachments/assets/e2bb807f-3cc0-494a-99f8-b2c7617c9e9b" />
+
+en bij de linkjes heb ik het verschil gemaakt door er een underline toe te passen als iemand er met zijn muis over heen hovert, zodat de gebruiker weet dat een interactive linkje is.
+
+
+<img width="425" height="67" alt="Scherm­afbeelding 2026-01-19 om 23 45 50" src="https://github.com/user-attachments/assets/79b81c79-bd99-4e28-b4df-d01d38d0b6e4" />
+
+<img width="305" height="67" alt="Scherm­afbeelding 2026-01-19 om 23 46 25" src="https://github.com/user-attachments/assets/1601c432-9d3d-4895-a674-17830622f171" />
+
+<img width="262" height="67" alt="Scherm­afbeelding 2026-01-19 om 23 46 20" src="https://github.com/user-attachments/assets/efd491b7-d9ba-4c20-aab0-d823889dda9a" />
 
 
 ## 4. Headings and Landmarks
@@ -54,6 +76,7 @@ En bij de locatie heb ik de tekst bold gemaakt, zodat het de gebruiker aandacht 
 Ik heb gebruik gemaakt van de h1-h6 hiërarchie.
 
 <img width="813" height="393" alt="Scherm­afbeelding 2026-01-19 om 23 35 13" src="https://github.com/user-attachments/assets/800880c2-c508-4493-8b4d-7d6555232bb6" />
+
 
 
 
