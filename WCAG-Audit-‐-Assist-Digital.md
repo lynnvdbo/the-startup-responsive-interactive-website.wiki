@@ -15,7 +15,7 @@ Oplossing een alt attribute toevoegen. Ik weet alleen niet hoe, want volgens mij
 
 **Niet genoeg contrast**
 
-Het gegeven design heeft deze kleuren, maar ik kan in hun styleguide kijken en testen welke kleuren wel ene geod contrast hebben.
+Het gegeven design heeft deze kleuren, heb al eerder geprobeerd dit aan te passen maar de kleuren werkten allemaal niet. Dus ik denk dat ik dan moet afwijken van het design en de knop zo gaan designen dat de kleurencontrast wel goed is.
 
 <img width="759" height="486" alt="Scherm­afbeelding 2026-01-19 om 23 32 28" src="https://github.com/user-attachments/assets/4d1c9331-f6c9-469a-887c-25e4c2d05cdb" />
 
