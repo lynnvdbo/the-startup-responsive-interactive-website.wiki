@@ -53,7 +53,7 @@ En bij de locatie heb ik de tekst bold gemaakt, zodat het de gebruiker aandacht 
 
 Ik heb gebruik gemaakt van de h1-h6 hiërarchie.
 
-<img width="813" height="393" alt="Scherm­afbeelding 2025-10-28 om 14 35 57" src="https://github.com/user-attachments/assets/9005a685-db56-4484-aaad-971f5c6cbf4d" />
+<img width="813" height="393" alt="Scherm­afbeelding 2026-01-19 om 23 35 13" src="https://github.com/user-attachments/assets/800880c2-c508-4493-8b4d-7d6555232bb6" />
 
 
 
