@@ -47,6 +47,27 @@ verandering van kleur
 <img width="350" height="575" alt="Scherm­afbeelding 2026-01-21 om 22 36 00" src="https://github.com/user-attachments/assets/e362a51b-e7a9-4bea-b17c-86931376f2ba" />
 
 
+en zoals eerder al vermeld in de WCAG audit hebben de twee contact us knoppen geen goed contrast.  I heb al andere uit en kleurenpalet geprobeerd, maar werkte ook niet.
+
+<img width="759" height="486" alt="Scherm­afbeelding 2026-01-19 om 23 32 28" src="https://github.com/user-attachments/assets/4d1c9331-f6c9-469a-887c-25e4c2d05cdb" />
+
+ De enige oplossing is om de contact button in de header een donkere blauw te geven
+
+<img width="165" height="82" alt="Image" src="https://github.com/user-attachments/assets/2715ef66-a240-4f87-977f-de43d27748c4" />
+
+<img width="400" height="600" alt="Image" src="https://github.com/user-attachments/assets/fd7766f4-830b-459c-af5c-7760087a1a60" />
+
+En de andere button onder aan de pagina wit met donkerblauwe tekst. Omdat de knop al op een blauwe achtergrond staat werkt geen een andere blauwe kleur.
+
+<img width="174" height="126" alt="Image" src="https://github.com/user-attachments/assets/2cd9e8c1-d3e0-4245-acf2-3693c3347605" />
+
+<img width="400" height="774" alt="Image" src="https://github.com/user-attachments/assets/c51de402-5c29-4378-ae70-338b85cb0927" />
+
+Dit hebben we niet als design gekregen en zo zijn de knoppen ook niet samen een geheel.
+
+
+
+
 
 
 
