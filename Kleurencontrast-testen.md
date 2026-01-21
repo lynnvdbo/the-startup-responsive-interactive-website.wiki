@@ -36,9 +36,17 @@ Ik heb het getest met de kleurenchecker en het is wel prima.
 
 Maar de gekleurde tekst in de quote is niet goed, dus hiervoor moet ik een ander kleur gaan gebruiken.
 
-<img width="1325" height="296" alt="Scherm­afbeelding 2026-01-21 om 22 23 46" src="https://github.com/user-attachments/assets/13180d03-aa2c-4a55-9192-eaa70a09ac8e" />
+<img width="815" height="257" alt="Scherm­afbeelding 2026-01-21 om 22 35 17" src="https://github.com/user-attachments/assets/e8a2d217-369e-411d-9392-7325e1f13877" />
 
 <img width="350" height="575" alt="Scherm­afbeelding 2026-01-21 om 22 27 11" src="https://github.com/user-attachments/assets/5e29282d-8bc1-4504-a738-8702c3fdedc9" />
+
+verandering van kleur
+
+<img width="829" height="276" alt="Scherm­afbeelding 2026-01-21 om 22 34 42" src="https://github.com/user-attachments/assets/dd701385-5d92-4c8f-b094-c36ee44f2568" />
+
+<img width="350" height="575" alt="Scherm­afbeelding 2026-01-21 om 22 36 00" src="https://github.com/user-attachments/assets/e362a51b-e7a9-4bea-b17c-86931376f2ba" />
+
+
 
 
 
